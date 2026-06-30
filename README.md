@@ -29,20 +29,25 @@ python -m etl.pipeline   # one-off run
 python -m etl.scheduler  # runs once, then daily
 ```
 
-Sample output against a real account:
+Sample output — run against `torvalds` instead of my own account, since my repos are too new to show meaningful star growth and a wall of zeros doesn't demonstrate much:
 
 ```
-                name   language  stars  age_days
-       url-shortener       Java      0        40
-       shortlink-api     Python      0         0
-           logtriage     Python      0         0
-  webhook-dispatcher       Java      0        25
-kafka-order-pipeline       Java      0        40
+       name language  stars  age_days
+      linux        C 237925      5412
+ AudioNoise        C   4394       172
+     uemacs        C   2065      3085
+GuitarPedal        C   2052       286
+   test-tlb        C   1025      3384
+      1590A OpenSCAD    568       486
+ pesconvert        C    566      3129
+ScrollWheel        C    351        27
 
-  language  repo_count  total_stars
-      Java           3            0
-    Python           2            0
+language  repo_count  total_stars
+       C           8       248727
+OpenSCAD           1          568
 ```
+
+Forks are already excluded — `linux` itself is the only one of these that isn't a small side project, which is exactly the kind of signal `language_breakdown` is meant to surface.
 
 ## Tests
 
